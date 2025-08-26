@@ -1,0 +1,22 @@
+# ============ hyperparameters used:
+batch_size = 64
+block_size = 256
+max_iters = 5000
+eval_interval = 1000
+learning_rate = 3e-4
+eval_iters = 200
+n_embd = 384
+n_layer = 6   
+n_head = 6 
+dropout = 0.2 
+# ===================================
+
+# ============== results:
+10.788929 M parameters
+step 0: train loss 4.2841, val loss 4.2815 | 0.01 mins elapsed
+step 1000: train loss 1.7459, val loss 1.8904 | 5.45 mins elapsed
+step 2000: train loss 1.4226, val loss 1.6306 | 11.20 mins elapsed
+step 3000: train loss 1.3088, val loss 1.5413 | 16.82 mins elapsed
+step 4000: train loss 1.2385, val loss 1.5060 | 22.45 mins elapsed
+step 4999: train loss 1.1832, val loss 1.4847 | 28.05 mins elapsed
+====================================
